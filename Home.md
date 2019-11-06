@@ -89,6 +89,7 @@
 ## Опросы:
 ### Опрос про версию Proxmox:
 #### https://t.me/ru_proxmox/33600
+#### https://t.me/ru_proxmox/54590 ( добавлена 6 версия )
 ### Опрос про обновления:
 #### https://t.me/ru_proxmox/895
 ### Установка Proxmox 6 на Hetzner
