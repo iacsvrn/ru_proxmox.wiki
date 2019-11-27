@@ -12,4 +12,5 @@ https://pve.proxmox.com/wiki/Windows_2012_guest_best_practices
 ***
 # Ускоренный перезапуск гипервизора
 https://t.me/ru_proxmox/38987
+
 https://forum.proxmox.com/threads/tip-fast-reboots-with-kexec.35624/
