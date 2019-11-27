@@ -24,14 +24,6 @@
 ### Proxmox HOWTO:
 #### https://pve.proxmox.com/wiki/Category:HOWTO
 
-## Best practices
-### Windows 2008:
-#### https://pve.proxmox.com/wiki/Windows_2008_guest_best_practices#Install_additional_VirtIO_drivers
-### Windows 10:
-#### https://pve.proxmox.com/wiki/Windows_10_guest_best_practices
-### Windows 2012:
-#### https://pve.proxmox.com/wiki/Windows_2012_guest_best_practices
-
 ### PCI проброс:
 #### https://pve.proxmox.com/wiki/Pci_passthrough
 #### https://pve.proxmox.com/wiki/PCI(e)_Passthrough
@@ -129,9 +121,7 @@
 ## Статьи про Proxmox
 ### Работа с кластером Proxmox: установка, настройка сети, ZFS, решение распространенных проблем:
 #### https://habr.com/ru/post/457894/
-### Для желающих быстрее ребутать гипервизор:
-#### https://t.me/ru_proxmox/38987
-#### https://forum.proxmox.com/threads/tip-fast-reboots-with-kexec.35624/
+
 
 
 
